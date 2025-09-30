@@ -1,0 +1,13 @@
+#project {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+img {
+    width: 450px;
+}
+
+figcaption {
+    text-align: center;
+}

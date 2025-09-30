@@ -1,0 +1,28 @@
+#container {
+    display: flex;
+    flex-direction: row;
+}
+
+#image img {
+    width: 175px;
+}
+
+#content {
+    align-self: center;
+}
+
+#image {
+    position: relative;
+}
+
+figcaption {
+    position: absolute;
+    z-index: 4;
+    bottom: 0.24rem;
+    width: 98.5%;
+    color: white;
+    background-color: black;
+    opacity: 0.50;
+    padding: 0.1rem;
+    text-align: center;
+}

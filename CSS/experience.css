@@ -1,0 +1,20 @@
+#job {
+    grid-area: 'job';
+    padding: 1rem;
+    background-color: rgba(47, 72, 88, 0.75);
+    color: white;
+    box-shadow: 2.5px 2.5px 7.5px rgba(0,0,0,0.4);
+}
+
+#description {
+    grid-area: 'description';
+    padding: 1rem;
+    background-color: white;
+    box-shadow: 2.5px 2.5px 7.5px rgba(0,0,0,0.1);
+}
+
+#experience {
+    display: grid;
+    grid-template-areas: 'job description';
+    padding-bottom: 1.5rem;
+}

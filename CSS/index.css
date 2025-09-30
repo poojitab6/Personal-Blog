@@ -1,0 +1,24 @@
+.main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 35rem;
+}
+
+.background {
+    background-color: #1b1b1b;
+    color: white;
+}
+
+#loginButton {
+    width: 8rem;
+    height: 2.5rem;
+    background-color: white;
+    border: none;
+    color: black;
+    border-radius: 0.5rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+    font-family: 'Lato', serif;
+}
